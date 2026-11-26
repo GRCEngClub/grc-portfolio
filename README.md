@@ -4,10 +4,22 @@ Build and deploy a professional portfolio website for GRC engineers — certific
 
 ## Install
 
-```bash
-/plugin marketplace add GRCEngClub/claude-grc-engineering
-/plugin install grc-portfolio@grc-engineering-suite
+The plugin is listed in the [GRC Engineering Club marketplace](https://github.com/GRCEngClub/claude-grc-engineering):
+
+```text
+/plugin install grc-portfolio --marketplace GRCEngClub/claude-grc-engineering
 ```
+
+On Claude Code older than 2.1.275, add the marketplace first with `/plugin marketplace add GRCEngClub/claude-grc-engineering`, then run `/plugin install grc-portfolio@grc-engineering-suite`.
+
+To try it from a clone of this repository: `claude --plugin-dir .`
+
+## Repository layout
+
+- `commands/`, `skills/`: the plugin's seven steps, from plan to CI/CD
+- `templates/`, `examples/`: the site config and React/Vite files the build step scaffolds from
+- `cloudformation/`, `lambda/`, `scripts/`: the AWS hosting stacks, the contact-form function and the deploy helpers
+- `demo/claude-grc-portfolio/`: a finished example site built with the plugin
 
 ## Workflow
 
