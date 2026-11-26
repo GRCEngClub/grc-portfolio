@@ -22,15 +22,15 @@ Saves repo URL and owner to `site-config.json`.
 
 ## Prerequisite
 
-Run `/grc-portfolio:build` first (`status.buildComplete === true`).
+Run `/portfolio:build` first (`status.buildComplete === true`).
 
 ## Example
 
 ```
-/grc-portfolio:repo ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:repo
+/portfolio:repo ~/Desktop/repos/my-grc-portfolio
+/portfolio:repo
 ```
 
 ## Next Step
 
-Run `/grc-portfolio:cicd` to set up automatic deployment on push to `main`.
+Run `/portfolio:cicd` to set up automatic deployment on push to `main`.

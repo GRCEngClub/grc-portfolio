@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website Infrastructure Skill
 
-You are running the `/grc-portfolio:infra` skill. Your job is to deploy the AWS infrastructure needed to host the website using CloudFormation.
+You are running the `/portfolio:infra` skill. Your job is to deploy the AWS infrastructure needed to host the website using CloudFormation.
 
 ## Step 1: Locate and Validate Config
 
@@ -15,7 +15,7 @@ Find `site-config.json`:
 - Check the current working directory
 - Ask the user if not found
 
-Read it and validate that `status.preflightComplete === true`. If not, tell the user to run `/grc-portfolio:preflight` first.
+Read it and validate that `status.preflightComplete === true`. If not, tell the user to run `/portfolio:preflight` first.
 
 ## Step 2: Choose Template
 
@@ -161,7 +161,7 @@ Tell the user:
 - CloudFront URL where the site will be accessible
 - Contact form API endpoint (if applicable)
 - DNS instructions (if custom domain)
-- Suggest running `/grc-portfolio:deploy` next to push the built site to AWS
+- Suggest running `/portfolio:deploy` next to push the built site to AWS
 
 ## Variables
 

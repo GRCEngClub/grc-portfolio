@@ -50,9 +50,9 @@
 
 ## Next Steps
 
-1. Run `/grc-portfolio:build` to scaffold the React/Vite project
-2. Run `/grc-portfolio:preflight` to validate AWS readiness
-3. Run `/grc-portfolio:infra` to deploy AWS infrastructure
-4. Run `/grc-portfolio:deploy` to publish the site
-5. Run `/grc-portfolio:repo` to create a GitHub repository
-6. Run `/grc-portfolio:cicd` to set up continuous deployment
+1. Run `/portfolio:build` to scaffold the React/Vite project
+2. Run `/portfolio:preflight` to validate AWS readiness
+3. Run `/portfolio:infra` to deploy AWS infrastructure
+4. Run `/portfolio:deploy` to publish the site
+5. Run `/portfolio:repo` to create a GitHub repository
+6. Run `/portfolio:cicd` to set up continuous deployment

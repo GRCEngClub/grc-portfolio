@@ -38,7 +38,7 @@ export default function Contact() {
             href="https://github.com/GRCEngClub/grc-portfolio"
             target="_blank" rel="noopener noreferrer"
           >
-            grc-portfolio plugin
+            portfolio plugin
           </a>
           {' '}— a Claude Code plugin for GRC engineers. Install it and build your own.
         </p>

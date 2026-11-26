@@ -1,4 +1,4 @@
-# grc-portfolio
+# portfolio
 
 Build and deploy a professional portfolio website for GRC engineers — certifications, frameworks, audit experience, tools, and projects — hosted on AWS with global CDN and HTTPS.
 
@@ -7,10 +7,10 @@ Build and deploy a professional portfolio website for GRC engineers — certific
 The plugin is listed in the [GRC Engineering Club marketplace](https://github.com/GRCEngClub/claude-grc-engineering):
 
 ```text
-/plugin install grc-portfolio --marketplace GRCEngClub/claude-grc-engineering
+/plugin install portfolio --marketplace GRCEngClub/claude-grc-engineering
 ```
 
-On Claude Code older than 2.1.275, add the marketplace first with `/plugin marketplace add GRCEngClub/claude-grc-engineering`, then run `/plugin install grc-portfolio@grc-engineering-suite`.
+On Claude Code older than 2.1.275, add the marketplace first with `/plugin marketplace add GRCEngClub/claude-grc-engineering`, then run `/plugin install portfolio@grc-engineering-suite`.
 
 To try it from a clone of this repository: `claude --plugin-dir .`
 
@@ -24,13 +24,13 @@ To try it from a clone of this repository: `claude --plugin-dir .`
 ## Workflow
 
 ```bash
-/grc-portfolio:plan ~/Desktop/repos/my-portfolio    # GRC questionnaire → site-config.json
-/grc-portfolio:build                                 # scaffold React/Vite project
-/grc-portfolio:preflight                             # validate AWS readiness
-/grc-portfolio:infra                                 # deploy S3 + CloudFront + Route 53
-/grc-portfolio:deploy                                # build + sync to S3 + invalidate CDN
-/grc-portfolio:repo                                  # create GitHub repo + push
-/grc-portfolio:cicd                                  # GitHub Actions OIDC auto-deploy
+/portfolio:plan ~/Desktop/repos/my-portfolio    # GRC questionnaire → site-config.json
+/portfolio:build                                 # scaffold React/Vite project
+/portfolio:preflight                             # validate AWS readiness
+/portfolio:infra                                 # deploy S3 + CloudFront + Route 53
+/portfolio:deploy                                # build + sync to S3 + invalidate CDN
+/portfolio:repo                                  # create GitHub repo + push
+/portfolio:cicd                                  # GitHub Actions OIDC auto-deploy
 ```
 
 ## What the Plan Step Captures

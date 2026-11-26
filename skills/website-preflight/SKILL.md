@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website Preflight Skill
 
-You are running the `/grc-portfolio:preflight` skill. Your job is to validate that all prerequisites are met for deploying a website to AWS, and guide the user through any human tasks required.
+You are running the `/portfolio:preflight` skill. Your job is to validate that all prerequisites are met for deploying a website to AWS, and guide the user through any human tasks required.
 
 ## Step 1: Locate Config
 
@@ -73,7 +73,7 @@ Run each check and record the result as PASS or FAIL:
    ```
    If found and status is "ISSUED", save the ARN to `aws.certArn` in config.
 
-10. **gh CLI installed** (for future /grc-portfolio:repo and /grc-portfolio:cicd steps)
+10. **gh CLI installed** (for future /portfolio:repo and /portfolio:cicd steps)
     ```bash
     gh --version
     ```
@@ -125,9 +125,9 @@ Once all checks pass:
 
 Tell the user:
 - All preflight checks passed
-- Suggest running `/grc-portfolio:build` next (if not done) or `/grc-portfolio:infra` to deploy infrastructure
+- Suggest running `/portfolio:build` next (if not done) or `/portfolio:infra` to deploy infrastructure
 
 ## Variables
 
 - `$TOOLKIT_DIR` = read from `site-config.json` `toolkitDir` field
-- `$ARGUMENTS` = arguments passed after `/grc-portfolio:preflight` (expected: project directory path)
+- `$ARGUMENTS` = arguments passed after `/portfolio:preflight` (expected: project directory path)

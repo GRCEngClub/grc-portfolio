@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website Build Skill
 
-You are running the `/grc-portfolio:build` skill. Your job is to scaffold a complete, production-ready React/Vite website from the `site-config.json` created by `/grc-portfolio:plan`.
+You are running the `/portfolio:build` skill. Your job is to scaffold a complete, production-ready React/Vite website from the `site-config.json` created by `/portfolio:plan`.
 
 ## Step 1: Locate and Validate Config
 
@@ -15,7 +15,7 @@ Find `site-config.json`:
 - Check the current working directory
 - Ask the user if not found
 
-Read it and validate that `status.planComplete === true`. If not, tell the user to run `/grc-portfolio:plan` first.
+Read it and validate that `status.planComplete === true`. If not, tell the user to run `/portfolio:plan` first.
 
 Read the `siteType` field to determine which components to generate.
 
@@ -206,7 +206,7 @@ Write this file at the **project root** (`<projectDir>/index.html`), not under `
 
 **.env.example:**
 ```
-# Contact Form API endpoint (from /grc-portfolio:infra deployment)
+# Contact Form API endpoint (from /portfolio:infra deployment)
 VITE_CONTACT_API_ENDPOINT=
 ```
 
@@ -249,7 +249,7 @@ Tell the user:
 - The project has been scaffolded at `<projectDir>`
 - List the files created
 - Tell them they can run `npm run dev` to preview locally
-- Suggest running `/grc-portfolio:preflight` next to check AWS readiness
+- Suggest running `/portfolio:preflight` next to check AWS readiness
 
 ## Important Guidelines
 

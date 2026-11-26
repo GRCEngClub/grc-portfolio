@@ -18,7 +18,7 @@ export default function Footer() {
               target="_blank" rel="noopener noreferrer"
               style={{ color: '#60a5fa' }}
             >
-              /grc-portfolio
+              /portfolio
             </a>
             {' '}· {new Date().getFullYear()}
           </p>

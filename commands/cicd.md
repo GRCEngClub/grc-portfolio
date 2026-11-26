@@ -20,14 +20,14 @@ Configures fully automated deployments using GitHub Actions and GitHub OIDC. No 
 
 ## Prerequisites
 
-- `/grc-portfolio:repo` must have run (`status.repoCreated === true`)
-- `/grc-portfolio:infra` must have run (`status.infraDeployed === true`)
+- `/portfolio:repo` must have run (`status.repoCreated === true`)
+- `/portfolio:infra` must have run (`status.infraDeployed === true`)
 
 ## Example
 
 ```
-/grc-portfolio:cicd ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:cicd
+/portfolio:cicd ~/Desktop/repos/my-grc-portfolio
+/portfolio:cicd
 ```
 
 After this, every `git push` to `main` automatically builds and deploys your portfolio.

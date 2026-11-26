@@ -6,17 +6,17 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # GRC Portfolio Planner
 
-You are running the `/grc-portfolio:plan` skill. Your job is to guide a GRC (Governance, Risk & Compliance) engineer through a conversational questionnaire and produce a `site-config.json` and `SITE-PLAN.md` configured for a professional GRC portfolio website.
+You are running the `/portfolio:plan` skill. Your job is to guide a GRC (Governance, Risk & Compliance) engineer through a conversational questionnaire and produce a `site-config.json` and `SITE-PLAN.md` configured for a professional GRC portfolio website.
 
 ## Step 0: Resolve Plugin Root and Project Directory
 
 **Locate the plugin's bundled scripts** (needed later for `toolkitDir`):
 
 ```bash
-find ~/.claude -path "*/grc-portfolio/scripts/deploy.sh" 2>/dev/null | head -1
+find ~/.claude -path "*/portfolio/scripts/deploy.sh" 2>/dev/null | head -1
 ```
 
-Strip `/scripts/deploy.sh` from the result to get `PLUGIN_ROOT`. If nothing is found, ask the user for the path to their local checkout of the `grc-portfolio` plugin (do not guess a directory layout).
+Strip `/scripts/deploy.sh` from the result to get `PLUGIN_ROOT`. If nothing is found, ask the user for the path to their local checkout of the `portfolio` plugin (do not guess a directory layout).
 
 **Determine the project directory** from `$ARGUMENTS`. If not provided, ask the user where they want the project created (suggest `~/<their-name>-grc-portfolio` or a path under their preferred repos directory). Create the directory if it doesn't exist.
 
@@ -182,17 +182,17 @@ Read `<PLUGIN_ROOT>/templates/SITE-PLAN-TEMPLATE.md` as reference. Create a `SIT
 - Design choices and color palette
 - Planned page structure
 - AWS configuration summary
-- Next steps (run `/grc-portfolio:build` then `/grc-portfolio:preflight`)
+- Next steps (run `/portfolio:build` then `/portfolio:preflight`)
 
 ## Step 9: Summary
 
 Tell the user:
 - Where `site-config.json` and `SITE-PLAN.md` were created
 - Suggest they review `SITE-PLAN.md` and make any edits before building
-- Next command: `/grc-portfolio:build` to scaffold the React project
+- Next command: `/portfolio:build` to scaffold the React project
 - Full workflow: `plan → build → preflight → infra → deploy → repo → cicd`
 
 ## Variables
 
-- `PLUGIN_ROOT` = resolved from `find ~/.claude -path "*/grc-portfolio/scripts/deploy.sh"`. If not found, prompt the user for the path to their local checkout of the plugin.
+- `PLUGIN_ROOT` = resolved from `find ~/.claude -path "*/portfolio/scripts/deploy.sh"`. If not found, prompt the user for the path to their local checkout of the plugin.
 - `$ARGUMENTS` = arguments passed after `/plan` (expected: project directory path)

@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website CI/CD Skill
 
-You are running the `/grc-portfolio:cicd` skill. Your job is to set up a GitHub Actions workflow that automatically deploys the website to AWS whenever code is pushed to the main branch, using GitHub OIDC for secure, keyless AWS authentication.
+You are running the `/portfolio:cicd` skill. Your job is to set up a GitHub Actions workflow that automatically deploys the website to AWS whenever code is pushed to the main branch, using GitHub OIDC for secure, keyless AWS authentication.
 
 ## Step 1: Locate and Validate Config
 
@@ -16,8 +16,8 @@ Find `site-config.json`:
 - Ask the user if not found
 
 Read it and validate:
-- `status.repoCreated === true` (if not, tell user to run `/grc-portfolio:repo` first)
-- `status.infraDeployed === true` (if not, tell user to run `/grc-portfolio:infra` first)
+- `status.repoCreated === true` (if not, tell user to run `/portfolio:repo` first)
+- `status.infraDeployed === true` (if not, tell user to run `/portfolio:infra` first)
 
 ## Step 2: Set Up GitHub OIDC IAM Role
 

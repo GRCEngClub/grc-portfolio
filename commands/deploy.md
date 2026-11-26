@@ -18,17 +18,17 @@ Your live URL is printed at the end.
 
 ## Prerequisites
 
-- `/grc-portfolio:build` must have run (`status.buildComplete === true`)
-- `/grc-portfolio:infra` must have run (`status.infraDeployed === true`)
+- `/portfolio:build` must have run (`status.buildComplete === true`)
+- `/portfolio:infra` must have run (`status.infraDeployed === true`)
 
 ## Example
 
 ```
-/grc-portfolio:deploy ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:deploy
+/portfolio:deploy ~/Desktop/repos/my-grc-portfolio
+/portfolio:deploy
 ```
 
 ## Next Steps
 
-- Run `/grc-portfolio:repo` to push code to GitHub
-- Run `/grc-portfolio:cicd` to set up automatic deploys on every push to `main`
+- Run `/portfolio:repo` to push code to GitHub
+- Run `/portfolio:cicd` to set up automatic deploys on every push to `main`

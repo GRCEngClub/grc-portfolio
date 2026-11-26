@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website Deploy Skill
 
-You are running the `/grc-portfolio:deploy` skill. Your job is to build the website and deploy it to the AWS infrastructure created by `/grc-portfolio:infra`.
+You are running the `/portfolio:deploy` skill. Your job is to build the website and deploy it to the AWS infrastructure created by `/portfolio:infra`.
 
 ## Step 1: Locate and Validate Config
 
@@ -15,9 +15,9 @@ Find `site-config.json`:
 - Check the current working directory
 - Ask the user if not found
 
-Read it and validate that `status.infraDeployed === true`. If not, tell the user to run `/grc-portfolio:infra` first.
+Read it and validate that `status.infraDeployed === true`. If not, tell the user to run `/portfolio:infra` first.
 
-Also validate that `status.buildComplete === true`. If not, tell the user to run `/grc-portfolio:build` first.
+Also validate that `status.buildComplete === true`. If not, tell the user to run `/portfolio:build` first.
 
 Extract needed values:
 - `aws.bucketName`
@@ -83,8 +83,8 @@ Tell the user:
 - The site is deployed and live
 - Provide the live URL
 - Note that CloudFront cache invalidation takes 1-2 minutes to fully propagate
-- Suggest running `/grc-portfolio:repo` to create a GitHub repo (if not done)
-- Suggest running `/grc-portfolio:cicd` to set up automatic deployments on push
+- Suggest running `/portfolio:repo` to create a GitHub repo (if not done)
+- Suggest running `/portfolio:cicd` to set up automatic deployments on push
 
 ## Variables
 

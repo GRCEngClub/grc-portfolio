@@ -6,7 +6,7 @@ allowed-tools: Bash, Read, Write, Edit, Glob
 
 # Website Repo Skill
 
-You are running the `/grc-portfolio:repo` skill. Your job is to create a GitHub repository for the website project and push the code.
+You are running the `/portfolio:repo` skill. Your job is to create a GitHub repository for the website project and push the code.
 
 ## Step 1: Locate and Validate Config
 
@@ -15,7 +15,7 @@ Find `site-config.json`:
 - Check the current working directory
 - Ask the user if not found
 
-Read it and validate that `status.buildComplete === true`. If not, tell the user to run `/grc-portfolio:build` first.
+Read it and validate that `status.buildComplete === true`. If not, tell the user to run `/portfolio:build` first.
 
 ## Step 2: Verify Prerequisites
 
@@ -122,7 +122,7 @@ Update `site-config.json`:
 Tell the user:
 - The repo was created at `<github.repoUrl>`
 - The code has been pushed
-- Suggest running `/grc-portfolio:infra` next (if not done) or `/grc-portfolio:cicd` to set up continuous deployment
+- Suggest running `/portfolio:infra` next (if not done) or `/portfolio:cicd` to set up continuous deployment
 
 ## Variables
 

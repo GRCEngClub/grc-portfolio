@@ -19,15 +19,15 @@ Deployment takes ~5–15 minutes. Stack outputs (bucket name, distribution ID, C
 
 ## Prerequisite
 
-Run `/grc-portfolio:preflight` first. All checks must pass.
+Run `/portfolio:preflight` first. All checks must pass.
 
 ## Example
 
 ```
-/grc-portfolio:infra ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:infra
+/portfolio:infra ~/Desktop/repos/my-grc-portfolio
+/portfolio:infra
 ```
 
 ## Next Step
 
-Run `/grc-portfolio:deploy` to build and push your site to the new infrastructure.
+Run `/portfolio:deploy` to build and push your site to the new infrastructure.

@@ -18,10 +18,10 @@ Guides a GRC engineer through building a professional portfolio website plan. As
 ## Example
 
 ```
-/grc-portfolio:plan ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:plan
+/portfolio:plan ~/Desktop/repos/my-grc-portfolio
+/portfolio:plan
 ```
 
 ## Next Step
 
-After reviewing `SITE-PLAN.md`, run `/grc-portfolio:build` to scaffold the React project.
+After reviewing `SITE-PLAN.md`, run `/portfolio:build` to scaffold the React project.

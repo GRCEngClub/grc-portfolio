@@ -26,10 +26,10 @@ Runs 10 automated checks against your AWS environment to verify everything is re
 ## Example
 
 ```
-/grc-portfolio:preflight ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:preflight
+/portfolio:preflight ~/Desktop/repos/my-grc-portfolio
+/portfolio:preflight
 ```
 
 ## Next Step
 
-Once all checks pass, run `/grc-portfolio:infra` to deploy the AWS infrastructure.
+Once all checks pass, run `/portfolio:infra` to deploy the AWS infrastructure.

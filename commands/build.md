@@ -4,7 +4,7 @@ description: Scaffold a production-ready React/Vite portfolio website from site-
 
 # GRC Portfolio Build
 
-Generates a complete React/Vite project from the `site-config.json` created by `/grc-portfolio:plan`. Components are pre-populated with your actual GRC content — no placeholder text.
+Generates a complete React/Vite project from the `site-config.json` created by `/portfolio:plan`. Components are pre-populated with your actual GRC content — no placeholder text.
 
 ## Arguments
 
@@ -36,15 +36,15 @@ vite.config.js
 
 ## Prerequisite
 
-Run `/grc-portfolio:plan` first to create `site-config.json`.
+Run `/portfolio:plan` first to create `site-config.json`.
 
 ## Example
 
 ```
-/grc-portfolio:build ~/Desktop/repos/my-grc-portfolio
-/grc-portfolio:build
+/portfolio:build ~/Desktop/repos/my-grc-portfolio
+/portfolio:build
 ```
 
 ## Next Step
 
-Preview locally with `npm run dev`, then run `/grc-portfolio:preflight` to validate AWS readiness.
+Preview locally with `npm run dev`, then run `/portfolio:preflight` to validate AWS readiness.
